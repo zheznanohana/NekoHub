@@ -1,0 +1,16 @@
+{
+  "ai_profiles": [
+    {
+      "name": "DeepSeek",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": "YOUR_DEEPSEEK_API_KEY",
+      "model": "deepseek-chat"
+    }
+  ],
+  "ai_active_profile_idx": 0,
+  "gotify": {
+    "url": "https://gotify.example.com",
+    "client_token": "YOUR_GOTIFY_CLIENT_TOKEN",
+    "app_token": "YOUR_GOTIFY_APP_TOKEN"
+  }
+}

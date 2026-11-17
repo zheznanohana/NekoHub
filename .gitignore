@@ -1,0 +1,81 @@
+# NekoHub Monorepo .gitignore
+
+# 通用忽略
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+*.log
+logs/
+tmp/
+temp/
+.tmp/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Python 缓存与环境
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+**/venv/
+**/env/
+.venv/
+**/.env
+**/.env.local
+**/.env.*
+
+# PyInstaller 打包产物
+pc/build/
+pc/dist/
+pc/*.spec
+
+# 用户私密数据与配置
+pc/config
+pc/config/
+pc/settings.json
+pc/neko_messages.db
+
+# Node.js / Vite 构建产物
+**/node_modules/
+**/.vite-cache/
+**/dist/
+web/.nuxt/
+web/.output/
+web/instance/
+docs/.vitepress/dist/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/*/build/
+android/local.properties
+android/*.jks
+android/*.keystore
+android/key.properties
+android/*.apk
+android/*.ap_
+android/*.aab
+android/secrets/
+
+# 敏感信息与数据库 (全局)
+*.pem
+*.key
+*.secret
+*password*
+*credential*
+*.db
+*.sqlite
+*.sqlite3
+config.json
+secrets.json
+credentials.json
